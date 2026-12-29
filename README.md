@@ -14,9 +14,9 @@ Jeg arbejder primært med Lua og udvikler scripts til ESX-baserede FiveM-servere
 - Værktøjer: Git
 
 ## Projekter
-
-- [Avenix Roleplay](https://github.com/bekkerdev/avenix-website): Website til en dansk FiveM-server med fokus på rolleleg, fællesskab og en professionel spilleroplevelse.
-
+destiny RolePlay - discord dev
+Agenda Roleplay - Head dev
+Synergy Roleplay - Web dev
 ## Kontakt
 
 - GitHub: [bekkerdev](https://github.com/bekkerdev)
