@@ -8,10 +8,9 @@ Jeg arbejder primært med Lua og udvikler scripts til ESX-baserede FiveM-servere
 
 ## Teknologier
 
-- Sprog: Lua, JavaScript, HTML, CSS
-- Framework: ESX
+- Sprog: Lua, JavaScript, js.
 - Platform: FiveM
-- Værktøjer: Git
+
 
 ## Projekter
 - destiny RolePlay - discord dev
