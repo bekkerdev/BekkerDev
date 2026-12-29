@@ -1,6 +1,6 @@
 # BekkerDEV
 
-**ESX Udvikler | Danmark**
+**Backend Udvikler/Vibe coder | Østrig**
 
 ## Om mig
 
