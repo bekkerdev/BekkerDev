@@ -1,16 +1,23 @@
-## Hi there 👋
+# Bekker
 
-<!--
-**bekkerdev/BekkerDev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**ESX Udvikler | Danmark**
 
-Here are some ideas to get you started:
+## Om mig
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Jeg er ESX-udvikler med fokus på FiveM og er i gang med at udvikle scripts og løsninger til ESX-servers. Jeg arbejder blandt andet med serverlogik, ressourcer og websites.
+
+## Teknologier
+
+- Sprog: Lua, JavaScript, HTML, CSS
+- Framework: ESX
+- Platform: FiveM
+- Værktøjer: Git
+
+## Projekter
+
+- [Avenix Roleplay](https://github.com/bekkerdev/avenix-website): Website til en dansk FiveM-server med fokus på rolleleg, fællesskab og en professionel spilleroplevelse.
+
+## Kontakt
+
+- GitHub: [bekkerdev](https://github.com/bekkerdev)
+- E-mail: [frederikbekker4@gmail.com](mailto:frederikbekker4@gmail.com)
