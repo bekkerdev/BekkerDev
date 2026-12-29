@@ -15,7 +15,7 @@ Jeg arbejder primært med Lua og udvikler scripts til ESX-baserede FiveM-servere
 
 ## Projekter
 
-- [Destiny RolePlay](https://github.com/bekkerdev/): Udvikling af ESX-baserede FiveM-løsninger og spilmekanikker.
+- **Destiny RolePlay:** Udvikling af ESX-baserede FiveM-løsninger og spilmekanikker. Projektet er privat.
 - [Avenix Roleplay](https://github.com/bekkerdev/avenix-website): Website til en dansk FiveM-server med fokus på rolleleg, fællesskab og en professionel spilleroplevelse.
 
 ## Kontakt
